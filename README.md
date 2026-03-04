@@ -2,8 +2,8 @@
 
 Official implementation of our paper:
 
-> **MedMerge: A Training-Free Model Merging Framework for Medical Knowledge Transfer into Vision–Language Models**  
-> (2025)
+> [**MedMerge: A Training-Free Model Merging Framework for Medical Knowledge Transfer into Vision–Language Models**](https://ieeexplore.ieee.org/document/11382027)  
+> TRPMS 2026
 
 
 ## 🧠 Overview
